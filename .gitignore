@@ -1,0 +1,41 @@
+# =========================
+# Unreal Generated
+# =========================
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# =========================
+# Editor / IDE
+# =========================
+.idea/
+.vscode/
+.vs/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.slnx
+*.DotSettings.user
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Unreal Assets (WICHTIG für dich)
+# =========================
+# Content/
